@@ -1,0 +1,49 @@
+exact land fraction (unit sphere, Natural Earth 1:50m) = 0.287475
+{'grid': 'QEAS ico L6', 'family': 'QEAS (this study)', 'N': 962, 'error_unrotated': '-1.097e-02', 'rms_error': '4.260e-03', 'mean_error': '5.704e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'QEAS ico L7', 'family': 'QEAS (this study)', 'N': 1922, 'error_unrotated': '-4.437e-03', 'rms_error': '3.339e-03', 'mean_error': '5.580e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'QEAS ico L8', 'family': 'QEAS (this study)', 'N': 3842, 'error_unrotated': '-1.166e-03', 'rms_error': '1.782e-03', 'mean_error': '2.134e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'QEAS ico L9', 'family': 'QEAS (this study)', 'N': 7682, 'error_unrotated': '-8.312e-04', 'rms_error': '1.017e-03', 'mean_error': '-6.316e-05', 'true_fraction': '2.875e-01'}
+{'grid': 'QEAS ico L10', 'family': 'QEAS (this study)', 'N': 15362, 'error_unrotated': '-2.731e-04', 'rms_error': '8.448e-04', 'mean_error': '-3.122e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'QEAS ico L11', 'family': 'QEAS (this study)', 'N': 30722, 'error_unrotated': '-4.172e-04', 'rms_error': '6.096e-04', 'mean_error': '-4.284e-05', 'true_fraction': '2.875e-01'}
+{'grid': 'QEAS ico L12', 'family': 'QEAS (this study)', 'N': 61442, 'error_unrotated': '-6.031e-04', 'rms_error': '3.889e-04', 'mean_error': '-2.616e-05', 'true_fraction': '2.875e-01'}
+{'grid': 'QEAS ico L13', 'family': 'QEAS (this study)', 'N': 122882, 'error_unrotated': '-2.241e-04', 'rms_error': '2.501e-04', 'mean_error': '-2.677e-05', 'true_fraction': '2.875e-01'}
+{'grid': 'QEAS ico B^5S', 'family': 'QEAS (this study)', 'N': 2882, 'error_unrotated': '-4.339e-03', 'rms_error': '2.641e-03', 'mean_error': '5.018e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'QEAS ico B^7S', 'family': 'QEAS (this study)', 'N': 11522, 'error_unrotated': '-1.120e-04', 'rms_error': '1.154e-03', 'mean_error': '1.744e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'QEAS ico B^9S', 'family': 'QEAS (this study)', 'N': 46082, 'error_unrotated': '-7.458e-05', 'rms_error': '5.639e-04', 'mean_error': '-2.319e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'QEAS ico B^11S', 'family': 'QEAS (this study)', 'N': 184322, 'error_unrotated': '-8.692e-05', 'rms_error': '1.707e-04', 'mean_error': '-1.558e-05', 'true_fraction': '2.875e-01'}
+{'grid': 'Fibonacci 962', 'family': 'Fibonacci lattice', 'N': 962, 'error_unrotated': '-5.730e-04', 'rms_error': '4.752e-03', 'mean_error': '1.506e-03', 'true_fraction': '2.875e-01'}
+{'grid': 'Fibonacci 1922', 'family': 'Fibonacci lattice', 'N': 1922, 'error_unrotated': '1.286e-03', 'rms_error': '3.233e-03', 'mean_error': '-6.387e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'Fibonacci 3842', 'family': 'Fibonacci lattice', 'N': 3842, 'error_unrotated': '-3.509e-03', 'rms_error': '1.895e-03', 'mean_error': '2.264e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'Fibonacci 7682', 'family': 'Fibonacci lattice', 'N': 7682, 'error_unrotated': '1.772e-03', 'rms_error': '1.445e-03', 'mean_error': '-4.342e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'Fibonacci 15362', 'family': 'Fibonacci lattice', 'N': 15362, 'error_unrotated': '-5.335e-04', 'rms_error': '7.436e-04', 'mean_error': '2.633e-05', 'true_fraction': '2.875e-01'}
+{'grid': 'Fibonacci 30722', 'family': 'Fibonacci lattice', 'N': 30722, 'error_unrotated': '1.113e-03', 'rms_error': '4.446e-04', 'mean_error': '-2.528e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'Fibonacci 61442', 'family': 'Fibonacci lattice', 'N': 61442, 'error_unrotated': '2.432e-04', 'rms_error': '3.619e-04', 'mean_error': '-5.301e-05', 'true_fraction': '2.875e-01'}
+{'grid': 'Fibonacci 122882', 'family': 'Fibonacci lattice', 'N': 122882, 'error_unrotated': '1.665e-04', 'rms_error': '1.656e-04', 'mean_error': '2.935e-06', 'true_fraction': '2.875e-01'}
+{'grid': 'HEALPix nside 8', 'family': 'HEALPix', 'N': 768, 'error_unrotated': '-1.013e-02', 'rms_error': '6.218e-03', 'mean_error': '-1.473e-03', 'true_fraction': '2.875e-01'}
+{'grid': 'HEALPix nside 16', 'family': 'HEALPix', 'N': 3072, 'error_unrotated': '1.587e-03', 'rms_error': '1.644e-03', 'mean_error': '9.036e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'HEALPix nside 32', 'family': 'HEALPix', 'N': 12288, 'error_unrotated': '-1.587e-03', 'rms_error': '9.509e-04', 'mean_error': '-1.950e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'HEALPix nside 64', 'family': 'HEALPix', 'N': 49152, 'error_unrotated': '-5.694e-04', 'rms_error': '3.669e-04', 'mean_error': '-1.096e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'HEALPix nside 100', 'family': 'HEALPix', 'N': 120000, 'error_unrotated': '-1.696e-05', 'rms_error': '2.119e-04', 'mean_error': '5.537e-06', 'true_fraction': '2.875e-01'}
+{'grid': 'Lat-lon 10 deg', 'family': 'Lat-lon, unweighted', 'N': 648, 'error_unrotated': '3.969e-02', 'rms_error': '2.800e-02', 'mean_error': '1.384e-02', 'true_fraction': '2.875e-01'}
+{'grid': 'Lat-lon 10 deg (cos-weighted)', 'family': 'Lat-lon, area-weighted', 'N': 648, 'error_unrotated': '-2.904e-03', 'rms_error': '7.769e-03', 'mean_error': '2.106e-03', 'true_fraction': '2.875e-01'}
+{'grid': 'Lat-lon 5 deg', 'family': 'Lat-lon, unweighted', 'N': 2592, 'error_unrotated': '4.702e-02', 'rms_error': '2.751e-02', 'mean_error': '1.081e-02', 'true_fraction': '2.875e-01'}
+{'grid': 'Lat-lon 5 deg (cos-weighted)', 'family': 'Lat-lon, area-weighted', 'N': 2592, 'error_unrotated': '2.493e-03', 'rms_error': '2.996e-03', 'mean_error': '1.067e-03', 'true_fraction': '2.875e-01'}
+{'grid': 'Lat-lon 2.5 deg', 'family': 'Lat-lon, unweighted', 'N': 10368, 'error_unrotated': '4.364e-02', 'rms_error': '2.836e-02', 'mean_error': '1.076e-02', 'true_fraction': '2.875e-01'}
+{'grid': 'Lat-lon 2.5 deg (cos-weighted)', 'family': 'Lat-lon, area-weighted', 'N': 10368, 'error_unrotated': '4.739e-04', 'rms_error': '1.633e-03', 'mean_error': '2.077e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'Lat-lon 2 deg', 'family': 'Lat-lon, unweighted', 'N': 16200, 'error_unrotated': '4.444e-02', 'rms_error': '2.770e-02', 'mean_error': '9.855e-03', 'true_fraction': '2.875e-01'}
+{'grid': 'Lat-lon 2 deg (cos-weighted)', 'family': 'Lat-lon, area-weighted', 'N': 16200, 'error_unrotated': '1.539e-03', 'rms_error': '8.476e-04', 'mean_error': '-4.701e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'Lat-lon 1 deg', 'family': 'Lat-lon, unweighted', 'N': 64800, 'error_unrotated': '4.350e-02', 'rms_error': '2.821e-02', 'mean_error': '1.040e-02', 'true_fraction': '2.875e-01'}
+{'grid': 'Lat-lon 1 deg (cos-weighted)', 'family': 'Lat-lon, area-weighted', 'N': 64800, 'error_unrotated': '1.196e-04', 'rms_error': '3.711e-04', 'mean_error': '7.265e-06', 'true_fraction': '2.875e-01'}
+{'grid': 'Lat-lon 0.5 deg', 'family': 'Lat-lon, unweighted', 'N': 259200, 'error_unrotated': '4.315e-02', 'rms_error': '2.804e-02', 'mean_error': '1.031e-02', 'true_fraction': '2.875e-01'}
+{'grid': 'Lat-lon 0.5 deg (cos-weighted)', 'family': 'Lat-lon, area-weighted', 'N': 259200, 'error_unrotated': '1.468e-04', 'rms_error': '1.373e-04', 'mean_error': '7.278e-05', 'true_fraction': '2.875e-01'}
+{'grid': 'H3 res 1', 'family': 'H3, unweighted', 'N': 842, 'error_unrotated': '-4.815e-03', 'rms_error': '7.034e-03', 'mean_error': '-3.613e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'H3 res 1 (area-weighted)', 'family': 'H3, area-weighted', 'N': 842, 'error_unrotated': '1.624e-03', 'rms_error': '6.054e-03', 'mean_error': '-1.640e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'H3 res 2', 'family': 'H3, unweighted', 'N': 5882, 'error_unrotated': '-7.298e-03', 'rms_error': '2.205e-03', 'mean_error': '-1.411e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'H3 res 2 (area-weighted)', 'family': 'H3, area-weighted', 'N': 5882, 'error_unrotated': '-1.699e-03', 'rms_error': '1.195e-03', 'mean_error': '-3.005e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'H3 res 3', 'family': 'H3, unweighted', 'N': 41162, 'error_unrotated': '-5.662e-03', 'rms_error': '2.056e-03', 'mean_error': '2.653e-05', 'true_fraction': '2.875e-01'}
+{'grid': 'H3 res 3 (area-weighted)', 'family': 'H3, area-weighted', 'N': 41162, 'error_unrotated': '-5.862e-04', 'rms_error': '4.735e-04', 'mean_error': '-1.183e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'H3 res 4', 'family': 'H3, unweighted', 'N': 288122, 'error_unrotated': '-5.102e-03', 'rms_error': '2.068e-03', 'mean_error': '1.345e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'H3 res 4 (area-weighted)', 'family': 'H3, area-weighted', 'N': 288122, 'error_unrotated': '-8.503e-05', 'rms_error': '1.271e-04', 'mean_error': '-5.005e-07', 'true_fraction': '2.875e-01'}
+{'grid': 'rHEALPix res 2', 'family': 'rHEALPix', 'N': 486, 'error_unrotated': '-5.582e-03', 'rms_error': '9.957e-03', 'mean_error': '-5.411e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'rHEALPix res 3', 'family': 'rHEALPix', 'N': 4374, 'error_unrotated': '1.734e-03', 'rms_error': '2.097e-03', 'mean_error': '-2.897e-04', 'true_fraction': '2.875e-01'}
+{'grid': 'rHEALPix res 4', 'family': 'rHEALPix', 'N': 39366, 'error_unrotated': '-1.461e-04', 'rms_error': '4.718e-04', 'mean_error': '-5.468e-05', 'true_fraction': '2.875e-01'}

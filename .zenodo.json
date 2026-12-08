@@ -1,0 +1,15 @@
+{
+  "title": "qeasphere: a quasi-equal area discrete global grid system with variable resolution",
+  "description": "Python implementation of a quasi-equal area, aperture-2 discrete global grid system obtained from the quasi-equal area subdivision of the sphere (newest-vertex bisection): cell identifiers, point location, neighbours, vertex index and hexagonal dual cells, variable-resolution cell sets with exact conservative transfer, and the scripts and results reproducing the accompanying Computers & Geosciences paper.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Lee, Sanghyun", "affiliation": "Republic of Korea Air Force Academy", "orcid": "0000-0002-9159-3985"},
+    {"name": "Cho, Donghyurn", "affiliation": "Republic of Korea Air Force Academy"},
+    {"name": "Kim, Songhyon", "affiliation": "Republic of Korea Air Force Academy", "orcid": "0000-0003-2258-8549"}
+  ],
+  "keywords": ["discrete global grid system", "equal-area grid", "newest-vertex bisection", "variable resolution", "sphere"],
+  "related_identifiers": [
+    {"identifier": "10.1016/j.cageo.2017.03.012", "relation": "isSupplementTo", "scheme": "doi"}
+  ]
+}

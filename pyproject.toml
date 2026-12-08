@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qeasphere"
+version = "1.0.0"
+description = "Quasi-equal area discrete global grid system with variable resolution, from the quasi-equal area subdivision of the sphere"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Sanghyun Lee" },
+  { name = "Donghyurn Cho" },
+  { name = "Songhyon Kim" },
+]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "scipy>=1.8"]
+
+[project.urls]
+Paper = "https://doi.org/10.1016/j.cageo.2017.03.012"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+examples = ["matplotlib>=3.5", "h3>=4", "s2sphere>=0.2.5", "rhealpixdggs>=0.5", "shapely>=2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

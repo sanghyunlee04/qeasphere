@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "qeasphere: a quasi-equal area discrete global grid system with variable resolution"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Lee
+    given-names: Sanghyun
+    orcid: "https://orcid.org/0000-0002-9159-3985"
+    affiliation: "Republic of Korea Air Force Academy"
+  - family-names: Cho
+    given-names: Donghyurn
+    affiliation: "Republic of Korea Air Force Academy"
+  - family-names: Kim
+    given-names: Songhyon
+    orcid: "https://orcid.org/0000-0003-2258-8549"
+    affiliation: "Republic of Korea Air Force Academy"
+keywords:
+  - discrete global grid system
+  - equal-area grid
+  - newest-vertex bisection
+  - variable resolution
+  - sphere
+references:
+  - type: article
+    authors:
+      - family-names: Lee
+        given-names: Sanghyun
+      - family-names: Mortari
+        given-names: Daniele
+    title: "Quasi-equal area subdivision algorithm for uniform points on a sphere with application to any geographical data distribution"
+    journal: "Computers & Geosciences"
+    volume: 103
+    start: 142
+    end: 151
+    year: 2017
+    doi: "10.1016/j.cageo.2017.03.012"

@@ -15,7 +15,7 @@ import numpy as np  # noqa: E402
 
 from qeasphere.geometry import equal_area_split_point, normalize, slerp, triangle_area  # noqa: E402
 from qeasphere.polyhedra import platonic_solid  # noqa: E402
-from qeasphere.refine import equal_area_centre, refine, sqrt3  # noqa: E402
+from qeasphere.refine import equal_area_centre, sqrt3  # noqa: E402
 from qeasphere.subdivision import _initial_split, bisect  # noqa: E402
 
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "figures")
@@ -121,17 +121,16 @@ ax.set_title("(a) Equal-area bisection", fontsize=7.5, loc="left")
 # (b) levels of the icosahedral family
 for row, (seed, final_b, tag) in enumerate((("icosahedron", 2, "b"),), start=1):
     sv, sf = platonic_solid(seed)
-    stages = [(sv, np.array(sf), "Level 0"), (*_initial_split(seed), "Level 1")]
+    # DGGS numbering: the 60 triangles of the initial split are the roots (level 0)
+    stages = [(sv, np.array(sf), "Icosahedron"), (*_initial_split(seed), "Level 0 (60 roots)")]
     vv, ff = _initial_split(seed)
-    for k in (1, 2):
+    for k in (1, 2, 3):
         vv, ff, _ = bisect(vv, ff)
-        stages.append((vv, ff, f"{k} bisection" + ("s" if k > 1 else "")))
-    rv, rf = refine(seed, "B" * final_b)
-    stages.append((rv, rf, f"{final_b} bisections, reshaped"))
+        stages.append((vv, ff, f"Level {k}"))
     for col, (pv, pf, title) in enumerate(stages):
         ax = fig.add_subplot(gs[row, col])
         if col == 0:
-            title = f"({tag}) {seed.capitalize()}, level 0"
+            title = f"({tag}) {title}"
         sphere_panel(ax, pv, pf, title, sv, sf, M, dots=(col == 4))
 
 fig.savefig(OUT / "Figure_method.pdf", bbox_inches="tight")

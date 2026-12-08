@@ -92,6 +92,7 @@ directory given as argument.
 | paper item | script | output |
 |---|---|---|
 | Table: DGGS cell geometry (QEAS, ISEA4T, ISEA4H, H3, S2, rHEALPix, ...) | `examples/dggs_evaluation.py` | `results/dggs_evaluation.csv` |
+| Newest-vertex property at all levels (Section 2) | `examples/nvb_margin.py` | `results/nvb_margin.csv` |
 | Table: ablation, equal-area vs midpoint splits | `examples/ablation_midpoint.py` | `results/ablation_*.csv` |
 | Figure: mesh ratio; Table: SCVT | `examples/paper_experiments.py`, `examples/scvt_comparison.py` | `results/uniformity_all.csv`, `results/scvt.csv` |
 | Table: variable resolution vs SCVT | `examples/scvt_warmstart.py` (metrics from `examples/adaptive_vs_scvt.py`) | `results/scvt_warmstart.csv` |

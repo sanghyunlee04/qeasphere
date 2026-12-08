@@ -2,8 +2,9 @@
 
 The icosahedral quasi-equal area subdivision of Lee and Mortari (2017) is a
 newest-vertex bisection: every triangle is split across the side opposite its
-newest vertex (verified to level 13 in the test suite; the largest angle is
-always at the newest vertex). The hierarchy is therefore a forest of 60 binary
+newest vertex (the largest angle is always at the newest vertex: verified with
+the exact geometry to level 16 and, by planar continuation, below it; see
+examples/nvb_margin.py). The hierarchy is therefore a forest of 60 binary
 trees, one per level-1 triangle, and every cell has exactly one parent and two
 children (aperture 2).
 

@@ -21,7 +21,7 @@ projection or iterative optimisation. This package turns it into a DGGS:
 ## Installation
 
 ```bash
-git clone https://github.com/<user>/qeasphere.git
+git clone https://github.com/sanghyunlee04/qeasphere.git
 cd qeasphere
 python -m pip install -e ".[test]"          # library and tests
 python -m pip install -e ".[examples]"      # also the packages used by the paper scripts

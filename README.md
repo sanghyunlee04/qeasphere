@@ -97,11 +97,15 @@ directory given as argument.
 | Table: variable resolution vs SCVT | `examples/scvt_warmstart.py` (metrics from `examples/adaptive_vs_scvt.py`) | `results/scvt_warmstart.csv` |
 | Moving region | `examples/moving_region.py`, `examples/moving_region_regen.py`, `examples/moving_region_dggs.py` | `results/moving_region*.csv` |
 | Land fraction case study | `examples/case_land_fraction.py ne_50m_land.geojson` | `results/land_fraction.csv` |
-| Figures | `examples/make_method_figure.py`, `make_dggs_figure.py`, `make_cell_figure.py`, `make_figures.py`, `make_adaptive_figure.py`, `make_moving_figure.py` | `Figure_*.pdf/png` |
+| Typhoon Hinnamnor case study | `examples/case_typhoon.py bst_all.txt oisst_hinnamnor.nc` | `results/typhoon_hinnamnor.csv` |
+| Figures | `examples/make_method_figure.py`, `make_dggs_figure.py`, `make_cell_figure.py`, `make_figures.py`, `make_adaptive_figure.py`, `make_moving_figure.py`, `make_typhoon_figure.py` | `Figure_*.pdf/png` |
 | Tests | `python -m pytest` | |
 
 The land fraction case study needs the public-domain Natural Earth 1:50m land
 polygons (`ne_50m_land.geojson`, https://www.naturalearthdata.com).
+The typhoon case study needs the JMA RSMC Tokyo best track (`bst_all.zip`, unzipped to
+`bst_all.txt`) and NOAA OISST v2.1 for 27 August to 10 September 2022; the download
+addresses are in the docstring of `examples/case_typhoon.py`.
 ISEA4T and ISEA4H are built with the Snyder projection in `qeasphere.isea`.
 Other scripts in `examples/` (counts and timing, the sqrt(3) variant, an RBF
 interpolation test) are supplementary and not used in the paper.
